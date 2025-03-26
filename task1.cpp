@@ -3,7 +3,7 @@
 #include<fstream>
 using namespace std;
 int main(){
-
+cout<<"task1 "<<endl;
 ofstream fout;
 fout.open("NewFile.txt",ios::app);
 ifstream fin;
